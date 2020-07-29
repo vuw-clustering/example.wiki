@@ -1,6 +1,3 @@
-Welcome to the example wiki!
-Welcome to the example wiki!
-
 These pages provide a bit more information about the set-up of the GitHub repositories for the VUW Clustering organisation.
 
 I will be pointing a lot at other sites, particularly
