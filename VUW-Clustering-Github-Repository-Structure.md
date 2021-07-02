@@ -68,9 +68,9 @@ This step makes you the owner of the new repository, which means you will be req
 
     a) Back in the main Github page for the repository, click on "settings" (towards the top right of the page).
     
-    b) Then click on "Collaborators and teams" in the left-hand menu.
+    b) Then click on "Manage access" in the left-hand menu.
     
-    c) Under "Teams" click on "Add a team" and type in your Github username in the text box, then click on it. The team that consists of you only should now appear on the list of teams.
+    c) Click on the green box that says "Invite teams or people" and type in your Github username in the text box, then click on it. The team that consists of you only should now appear on the list of teams.
 
     d) Click the dropdown button next to your team and select "admin".
 
@@ -80,9 +80,9 @@ This will give you admin rights for this repository.
     
     a) Back in the main Github page for the repository, click on "settings" (towards the top right of the page).
     
-    b) Then click on "Collaborators and teams" in the left-hand menu.
+    b) Then click on "Manage access" in the left-hand menu.
     
-    c) Under "Teams" click on "Add a team" and click on `admin_only` or type in "admin_only" and then click on it. The "admin_only" team should then appear on the list of teams.
+    c) Click on the green box that says "Invite teams or people" and click on `admin_only` or type in "admin_only" and then click on it. The "admin_only" team should then appear on the list of teams.
 
     d) Click the dropdown button next to the "admin_only" team and select "admin".
 
